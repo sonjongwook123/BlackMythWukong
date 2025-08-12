@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f64d4db9feac2a4d94587ccf116b0b7, type: 3}
+  m_Name: OpeningScene
+  m_EditorClassIdentifier: 
+  bigGroupActors: []
+  actors: []
+  cutList:
+  - cutTime: 25
+    subTitleList: []
+    audioClips: []
+    actingList: []
+    cameraDataList:
+    - position: {x: -0.4059556, y: -0.36657244, z: -244.4315}
+      rotation: {x: 344.39365, y: 150.46007, z: 359.98007}
+      time: 5
+    - position: {x: -1.0225055, y: -0.26155084, z: -244.79642}
+      rotation: {x: 349.20648, y: 149.42621, z: 359.9834}
+      time: 2
+    - position: {x: -1.4133929, y: -0.28174663, z: -245.54323}
+      rotation: {x: 355.9101, y: 78.26382, z: 359.97794}
+      time: 2
+    - position: {x: 0.56344765, y: -0.9897348, z: -246.87071}
+      rotation: {x: 338.89328, y: 346.31143, z: 359.97528}
+      time: 3
+    - position: {x: 0.58220994, y: -0.3296988, z: -246.94179}
+      rotation: {x: 356.082, y: 348.71045, z: 359.9778}
+      time: 5
+    - position: {x: 0.4949112, y: 0.029840887, z: -246.45949}
+      rotation: {x: 358.14462, y: 356.4445, z: 359.97787}
+      time: 5
+    isChangeMusic: 1
+    musicData:
+      bgm: 0
+  - cutTime: 30
+    subTitleList: []
+    audioClips: []
+    actingList: []
+    cameraDataList:
+    - position: {x: 20.192453, y: 15.675589, z: -234.95126}
+      rotation: {x: 336.83063, y: 58.67651, z: 359.9764}
+      time: 3
+    - position: {x: 50.292618, y: 38.679928, z: -239.95851}
+      rotation: {x: 339.7527, y: 68.81693, z: 359.97626}
+      time: 3
+    - position: {x: 54.393497, y: 68.65129, z: -293.22406}
+      rotation: {x: 351.78476, y: 75.68805, z: 359.97748}
+      time: 3
+    isChangeMusic: 0
+    musicData:
+      bgm: -1
+  isCameraPosOriginWhenEnd: 0
+  isSceneChangeWhenEnd: 0
+  nextSceneName: 
